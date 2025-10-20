@@ -692,13 +692,6 @@ class DiffBuilder(object):
             yield curr[2]
             curr = curr[1]
 
-    def __iter__(self):
-        root = self.__root
-        curr = root[1]
-        while curr is not root:
-            yield curr[2]
-            curr = curr[1]
-
     def execute(self):
         root = self.__root
         curr = root[1]
