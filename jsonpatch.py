@@ -246,6 +246,7 @@ class JsonPatch(object):
         return not(self == other)
 
     @classmethod
+    @classmethod
     def from_string(cls, patch_str):
         """Creates JsonPatch instance from string source.
 
