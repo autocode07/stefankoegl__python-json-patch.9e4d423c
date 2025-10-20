@@ -686,11 +686,8 @@ class DiffBuilder(object):
         index[:] = []
 
     def iter_from(self, start):
-        root = self.__root
-        curr = start[1]
-        while curr is not root:
-            yield curr[2]
-            curr = curr[1]
+        """TODO: Implement this function"""
+        pass
 
     def __iter__(self):
         root = self.__root
