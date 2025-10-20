@@ -846,7 +846,10 @@ class DiffBuilder(object):
 
 
 def _path_join(path, key):
-    if key is None:
-        return path
-
-    return path + '/' + str(key).replace('~', '~0').replace('/', '~1')
+    """TODO: Implement this function"""
+    if path == '':
+        # Root path case
+        return '/' + str(key).replace('~', '~0').replace('/', '~1')
+    else:
+        # Non-root path case
+        return path + '/' + str(key).replace('~', '~0').replace('/', '~1')
