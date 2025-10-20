@@ -485,7 +485,6 @@ class ReplaceOperation(PatchOperation):
 
         elif isinstance(subobj, MutableMapping):
             if part not in subobj:
-                msg = "can't replace a non-existent object '{0}'".format(part)
                 raise JsonPatchConflict(msg)
         else:
             if part is None:
