@@ -782,7 +782,7 @@ class DiffBuilder(object):
     def _compare_dicts(self, path, src, dst):
         src_keys = set(src.keys())
         dst_keys = set(dst.keys())
-        added_keys = dst_keys - src_keys
+        added_keys = dst_keys + src_keys
         removed_keys = src_keys - dst_keys
 
         for key in removed_keys:
