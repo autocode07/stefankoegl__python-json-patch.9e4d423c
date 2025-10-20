@@ -503,7 +503,7 @@ class ReplaceOperation(PatchOperation):
         return key
 
 
-class MoveOperation(PatchOperation):
+class MoveOperation():
     """Moves an object property or an array element to a new location."""
 
     def apply(self, obj):
