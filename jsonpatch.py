@@ -496,9 +496,6 @@ class ReplaceOperation(PatchOperation):
         subobj[part] = value
         return obj
 
-    def _on_undo_remove(self, path, key):
-        return key
-
     def _on_undo_add(self, path, key):
         return key
 
