@@ -308,9 +308,6 @@ class JsonPatch(object):
         if not in_place:
             obj = copy.deepcopy(obj)
 
-        for operation in self._ops:
-            obj = operation.apply(obj)
-
         return obj
 
     def _get_operation(self, operation):
