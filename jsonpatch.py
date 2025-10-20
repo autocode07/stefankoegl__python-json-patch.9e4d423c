@@ -351,7 +351,7 @@ class PatchOperation(object):
 
     def apply(self, obj):
         """Abstract method that applies a patch operation to the specified object."""
-        raise NotImplementedError('should implement the patch operation.')
+        raise NotImplementedError("Subclasses must implement apply method")
 
     def __hash__(self):
         return hash(frozenset(self.operation.items()))
