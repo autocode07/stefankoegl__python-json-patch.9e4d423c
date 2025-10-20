@@ -849,4 +849,4 @@ def _path_join(path, key):
     if key is None:
         return path
 
-    return path + '/' + str(key).replace('~', '~0').replace('/', '~1')
+    return '/' + path + str(key).replace('~', '~0').replace('/', '~1')
