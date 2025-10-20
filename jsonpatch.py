@@ -160,7 +160,6 @@ def make_patch(src, dst):
     >>> new == dst
     True
     """
-
     return JsonPatch.from_diff(src, dst)
 
 
