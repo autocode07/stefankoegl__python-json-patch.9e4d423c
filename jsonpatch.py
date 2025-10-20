@@ -576,17 +576,8 @@ class MoveOperation(PatchOperation):
         return key
 
     def _on_undo_add(self, path, key):
-        if self.from_path == path:
-            if self.from_key > key:
-                self.from_key -= 1
-            else:
-                key -= 1
-        if self.path == path:
-            if self.key > key:
-                self.key -= 1
-            else:
-                key += 1
-        return key
+        """TODO: Implement this function"""
+        pass
 
 
 class TestOperation(PatchOperation):
