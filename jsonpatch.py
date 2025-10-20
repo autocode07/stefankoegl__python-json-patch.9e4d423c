@@ -242,8 +242,10 @@ class JsonPatch(object):
             return False
         return self._ops == other._ops
 
-    def __ne__(self, other):
-        return not(self == other)
+    def __eq__(self, other):
+        if not isinstance(other, PatchOperation):
+            return False
+        return self.operation == other.operation
 
     @classmethod
     def from_string(cls, patch_str):
