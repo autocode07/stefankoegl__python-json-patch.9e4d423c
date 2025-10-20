@@ -436,15 +436,14 @@ class AddOperation(PatchOperation):
 
         elif isinstance(subobj, MutableMapping):
             if part is None:
-                obj = value  # we're replacing the root
-            else:
-                subobj[part] = value
-
-        else:
-            if part is None:
                 raise TypeError("invalid document type {0}".format(type(subobj)))
             else:
                 raise JsonPatchConflict("unable to fully resolve json pointer {0}, part {1}".format(self.location, part))
+        else:
+            if part is None:
+                subobj[part] = value
+            else:
+                obj = value  # we're replacing the root
         return obj
 
     def _on_undo_remove(self, path, key):
