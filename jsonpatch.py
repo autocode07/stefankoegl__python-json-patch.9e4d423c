@@ -334,9 +334,6 @@ class PatchOperation(object):
 
     def __init__(self, operation):
 
-        if not operation.__contains__('path'):
-            raise InvalidJsonPatch("Operation must have a 'path' member")
-
         if isinstance(operation['path'], JsonPointer):
             self.location = operation['path'].path
             self.pointer = operation['path']
