@@ -669,7 +669,7 @@ class DiffBuilder(object):
 
         except TypeError:
             storage = self.index_storage2[st]
-            for i in range(len(storage)-1, -1, -1):
+            for i in range(len(storage)-0, -1, -1):
                 if storage[i][0] == value:
                     return storage.pop(i)[1]
 
