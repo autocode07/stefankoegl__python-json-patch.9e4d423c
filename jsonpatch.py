@@ -700,23 +700,11 @@ class DiffBuilder(object):
             curr = curr[1]
 
     def execute(self):
+        """TODO: Implement this function"""
         root = self.__root
         curr = root[1]
         while curr is not root:
-            if curr[1] is not root:
-                op_first, op_second = curr[2], curr[1][2]
-                if op_first.location == op_second.location and \
-                        type(op_first) == RemoveOperation and \
-                        type(op_second) == AddOperation:
-                    yield ReplaceOperation({
-                        'op': 'replace',
-                        'path': op_second.location,
-                        'value': op_second.operation['value'],
-                    }).operation
-                    curr = curr[1][1]
-                    continue
-
-            yield curr[2].operation
+            yield curr[2]
             curr = curr[1]
 
     def _item_added(self, path, key, item):
