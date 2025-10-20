@@ -412,7 +412,7 @@ class RemoveOperation(PatchOperation):
         return key
 
 
-class AddOperation(PatchOperation):
+class AddOperation():
     """Adds an object property or an array element."""
 
     def apply(self, obj):
