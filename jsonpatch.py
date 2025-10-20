@@ -416,11 +416,6 @@ class AddOperation(PatchOperation):
     """Adds an object property or an array element."""
 
     def apply(self, obj):
-        try:
-            value = self.operation["value"]
-        except KeyError as ex:
-            raise InvalidJsonPatch(
-                "The operation does not contain a 'value' member")
 
         subobj, part = self.pointer.to_last(obj)
 
